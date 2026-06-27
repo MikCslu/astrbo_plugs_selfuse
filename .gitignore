@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.wav
+*.mp3
+*.ogg
+*.flac
+audio_files/
+temp_audio/
+assets/pay*.jpg
+.DS_Store
